@@ -1,0 +1,302 @@
+ *{
+    padding:0;
+    margin: 0;
+    color: black; 
+    background-color:white;
+}
+#timedate{
+    height: 20px;
+    display:flex;
+  align-items: center;
+    justify-content:space-around;
+    font-size: 1rem;
+} 
+.logo {
+    background-image: url("grocery.jpg"); 
+    background-size:contain;
+    height: 30px;
+    width: 87%;
+}
+.navbar{
+    height: 70px;
+    display: flex;
+align-items: center;
+border-bottom: 1px solid black;
+}
+.logo-icon{
+display: flex;
+align-items: center;
+justify-content: left;
+width: 87%;
+}
+.food-icon{
+margin: 10px;
+}
+.logo{
+margin: 10px;
+}
+.all-icon{
+    display: flex;
+align-items: center;
+justify-content: right;
+}
+.profile-icon{
+    margin: 10px;
+}
+.search-icon{
+    margin: 10px;
+}
+.caet-icon{
+    margin: 10px;
+}
+.like-icon{
+    margin: 10px;
+}
+/* hero section */
+
+.search-input{
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    margin:15px;;
+    height: 35px;
+    width: 40%;
+    background-color: bisque;
+}
+.smooth-off{
+    display: flex;
+    align-items:self-start;
+    justify-content: center;
+}
+.smooth {
+    display:inline;
+    align-items: center;
+    width:50% ;
+    align-items: center;
+    justify-content: right;
+}
+.off{
+    width: 50%;
+    align-items: center;
+    justify-content: center;  
+} 
+.off-20{
+    margin-bottom: 30%;
+}
+.natural{
+    color: rgb(217, 128, 33);
+    font-size: 1.5rem;
+}
+.search-input1{
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    margin:15px;;
+    height: 30px;
+    width: 80px;
+}
+.juice-image{
+    background-image: url("h-smooth_orange_juice.jpg"); 
+    background-size:contain;
+    height: 600px;
+    width: 600px;
+}
+.category{
+    height: 70px;
+    display: flex;
+align-items: center;
+margin-bottom: 10px;
+}
+#cate{
+    width: 70%;
+}
+#categ{
+    width: 20%;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+
+}
+#catego{
+    width:5% ;
+    display: flex;
+    align-items: center;
+    justify-content: right;
+}
+.categorys{
+    display: flex;
+justify-content:space-evenly;
+background-color: #f5f5f5;
+margin-bottom: 10px;
+}
+.shop-section{
+    display: flex;
+    flex-wrap:wrap ;
+    justify-content: space-evenly;
+    background-color: #f5f5f5;
+    height: 370px;
+    margin-bottom: 10px;
+}
+.box{
+    width: 23%;
+    height: 300px;
+    background-color: white;
+    padding: 20px 0px 15px;
+    margin-top: 15px;
+}
+.box-image{
+    height: 200px;
+    background-size:cover ;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.box_contant{
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+.box_contant p{
+    color: #007185;
+}
+.product-nav{
+    margin-top: 25px;
+    margin-bottom: 10px;
+    display: flex;
+    height: 60px;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#produ-nav-newbrands{
+    width: 70%;
+}
+
+.upto{
+    margin-left: 7%;
+}
+#upto-25{
+    color: rgb(217, 128, 33);
+}
+.upto-25-shop{
+    margin-bottom: 100px;
+}
+.page5{
+   margin-left: 40%;
+}
+#frist-purchase-25{
+    color: rgb(217, 128, 33);
+}
+.frist-purchase{
+    margin-bottom: 80px;
+}
+#enter-name{
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+#enter-email{
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+#submit-button{
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    margin:15px;
+    height: 30px;
+    width: 180px;
+    font-style: italic;
+
+}
+.blog{
+    height: 70px;
+    display: flex;
+align-items: center;
+margin-bottom: 10px;
+margin-top: 90px;
+}
+#blog-text{
+    width: 90%;
+}
+/* #blog-read-all{
+    display: flex;
+    align-items: center;
+    justify-content: right;
+} */
+ .freshfruits{
+    display:inline-block ;
+    flex-wrap:wrap ;
+    justify-content: center;
+    background-color: whitesmoke;
+    height: 620px;
+    margin-bottom: 10px;
+   
+ }
+ .fruits-image{
+    background-size:contain;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    height: 570px;
+    width: 780px; 
+ }
+ .cashew-butter{
+    width: 640px;
+ }
+ .sweets-images{
+    height: 520px;
+ }
+ .people-looking-for{
+    margin-top: 50px;
+    margin-bottom: 30px;
+ }
+ .people-looking-button{
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+    height: 30px;
+    font-style: italic;
+    background-color: #f5f5f5;
+ }
+ .app-play{
+    margin-top: 50px;
+    margin-bottom: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+ }
+ .add-frist {
+    color: black;
+    font-size: 0.85rem;
+    margin-left: 15px;
+}
+.add-sec {
+    font-size: 1rem;
+    margin-left: 3px;
+}
+.add-icon {
+    display: flex;
+    align-items: center;
+}
+.foodmart-social-media-image{
+    background-image: url("grocery.jpg"); 
+    background-size:contain;
+    height: 30px;
+    width: 100%;
+}
+.foodmart-social-media{
+    background-color: #f5f5f5;
+    margin-left:45% ;
+    margin-right: 40%;
+}
+#button-media{
+    margin: 5px;
+    background-color:antiquewhite;
+}
+.footer{
+    margin-top: 50px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
